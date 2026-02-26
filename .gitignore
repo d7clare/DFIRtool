@@ -1,0 +1,33 @@
+# Executables (too large for GitHub)
+*.exe
+
+# Large folders - users should download separately
+Python_Portable/
+tools/
+
+# Evidence folders (contain collected data)
+Evidence_*/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+
+# Cache folders
+config/cache/
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store

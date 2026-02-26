@@ -1,0 +1,5 @@
+{
+    "virustotal_api_key": "",
+    "abuseipdb_api_key": "",
+    "_comment": "Add your API keys here. Get them from: VirusTotal: https://www.virustotal.com/gui/my-apikey | AbuseIPDB: https://www.abuseipdb.com/account/api"
+}
